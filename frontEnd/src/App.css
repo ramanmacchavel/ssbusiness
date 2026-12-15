@@ -1,0 +1,211 @@
+:root {
+  --primary: #667eea;
+  --primary-dark: #5646c2;
+  --accent: #764ba2;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+}
+
+#content {
+  min-height: 100vh;
+  padding-top: 72px;
+  padding-left: 20px;
+  padding-right: 20px;
+  background: var(--bg);
+}
+
+/* Layout shells */
+.app-shell {
+  background: var(--bg);
+}
+
+.content-area {
+  padding-top: 24px !important;
+}
+
+.content-surface {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border);
+  min-height: calc(100vh - 120px);
+}
+
+.drawer-segment {
+  margin-top: 30px !important;
+  margin-bottom: 50px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.drawer-panel {
+  position: fixed !important;
+  width: 500px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  padding: 12px !important;
+  border-left: 1px solid var(--border) !important;
+}
+
+.drawer-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  font-weight: 700 !important;
+}
+
+.drawer-close {
+  background: #ef4444;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.drawer-body {
+  padding: 0 4px;
+}
+
+.radio-stack {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.notification-table.ui.table thead th {
+  background: #eef2ff !important;
+  color: #4338ca !important;
+  font-weight: 700 !important;
+}
+
+.notification-table.ui.table td {
+  padding: 12px 14px !important;
+}
+
+.bottom-alerts {
+  margin-right: 20px !important;
+}
+
+.footer-menu {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.footer-chip {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.footer-chip.secondary {
+  background: #eef2ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+  box-shadow: none;
+}
+
+/* Global form + button styling */
+.ui.form .field > label {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ui.form input,
+.ui.form textarea,
+.ui.selection.dropdown,
+.ui.input > input {
+  background: #f9fafb !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  padding: 12px 14px !important;
+  color: var(--text) !important;
+}
+
+.ui.form input:focus,
+.ui.form textarea:focus,
+.ui.selection.dropdown:focus,
+.ui.input > input:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.18) !important;
+  background: #ffffff !important;
+}
+
+.ui.button,
+button {
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  padding: 12px 16px !important;
+  border: 1px solid transparent !important;
+}
+
+.ui.primary.button,
+.ui.positive.button,
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.35) !important;
+}
+
+.ui.negative.button {
+  background: #fef2f2 !important;
+  color: #b91c1c !important;
+  border-color: #fecdd3 !important;
+}
+
+.ui.table {
+  border-radius: 14px !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+.ui.table td,
+.ui.table th {
+  padding: 12px 14px !important;
+}
+
+.ui.table thead th {
+  background: #f8fafc !important;
+  color: #111827 !important;
+  font-weight: 700 !important;
+}
+
+.ui.menu {
+  border: none !important;
+}
+
+.ui.menu .item {
+  font-weight: 600 !important;
+}
+
+/* Tabs + active states */
+.ui.vertical.tabular.menu .active.item {
+  background: var(--primary) !important;
+  color: #ffffff !important;
+  border-color: var(--primary) !important;
+}
+
+.inv-header {
+  background: var(--primary);
+}

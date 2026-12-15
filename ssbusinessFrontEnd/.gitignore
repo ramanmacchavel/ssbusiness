@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Vite build output
+dist/
+dist-ssr/
+build/
+
+# Packaged copies and Mac zip metadata
+*.zip
+__MACOSX/
+
+# Local env and logs
+.env
+.env.*
+*.local
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

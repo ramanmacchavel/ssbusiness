@@ -1,0 +1,56 @@
+.topbar-menu {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.25) !important;
+  color: #ffffff !important;
+}
+
+.topbar-menu .item {
+  color: #f8fafc !important;
+  font-weight: 600 !important;
+}
+
+.topbar-menu .item.brand {
+  font-size: 1.05rem;
+  font-weight: 800 !important;
+}
+
+.topbar-menu .item.logout-link:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.mobile-dropdown {
+  box-shadow: none !important;
+}
+
+.header-brand-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-brand-card .brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #5b21b6;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.3);
+}
+
+.header-brand-card .brand-title {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.header-brand-card .brand-subtitle {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e0e7ff;
+  line-height: 1.1;
+}
+

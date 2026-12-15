@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+dist-ssr/
+build/
+
+# Java / Maven build output
+target/
+*.class
+
+# Packaged copies and Mac zip metadata
+*.zip
+__MACOSX/
+
+# Local env and logs
+.env
+.env.*
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+SSBusinessSetupBackEnd/SilverStartBackend.zip

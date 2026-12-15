@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.loginForm {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#grad1 {
+  height: 100vh;
+  background: linear-gradient(to right, #00cccc, #9933ff);
+}
+
+/* PurchaseListWithCat.css */
+
+/* Default styling for menu items */
+.ui.menu .item {
+  display: inline-block;
+  margin-right: 10px; /* Adjust the spacing between items */
+}
+
+/* Media query for responsive styling */
+@media screen and (max-width: 767px) {
+  /* Adjust the styling for smaller screens */
+  .ui.menu .item {
+    display: block;
+    margin-bottom: 10px; /* Adjust the spacing between items on smaller screens */
+  }
+}
+
+/* Responsive styling for Tab component */
+.responsive-tab {
+  overflow-x: auto;
+  white-space: nowrap;
+
+  @media screen and (max-width: 767px) {
+    /* Adjust styling for smaller screens */
+    overflow-x: visible;
+    white-space: normal;
+  }
+}
+
+.wrapped {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+/* Custom CSS */
+.custom-dropdown .menu {
+  z-index: 9999; /* Adjust the z-index value as needed */
+}
+
+.customTableCell {
+  margin-left: 10px !important; /* Adding !important to override Semantic UI's styles */
+}
+
+.ag-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.black-text {
+  color: black !important;
+}
+input:disabled {
+  color: blue;
+}
+
+.editorClassName {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 4px;
+  min-height: 200px; /* Adjust height if needed */
+}
+
+.wrapperClassName {
+  border: 1px solid #ccc;
+  /* Optional: styling for the wrapper */
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.label123 {
+  display: block;
+  margin: 0 0 0.28571429rem 0;
+  color: rgba(0, 0, 0, 0.87);
+  font-size: 0.92857143em;
+  font-weight: 700;
+  text-transform: none;
+}
